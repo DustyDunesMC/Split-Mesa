@@ -9,7 +9,7 @@ The A might have a proper split while the B only has a hairline crack and a chip
 It works best at headline sizes: posters, signs, titles, game UI. At small sizes the cracks fade
 into texture and the text stays readable.
 
-**[Specimen and type tester](https://dustydunesmc.github.io/split-mesa/)**
+**[Specimen and type tester](https://dustydunesmc.github.io/Split-Mesa/)**
 
 ## Character set
 
