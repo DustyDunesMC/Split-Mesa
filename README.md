@@ -35,6 +35,32 @@ one, which fills in the cracks.
 - Western European letters: `À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ñ Ò Ó Ô Õ Ö Ø Ù Ú Û Ü Ý Ÿ ß ẞ`
 - 66 icons in the Private Use Area, listed below
 
+## Map and interface icons
+
+Besides the font, Split Mesa comes with 24 standalone icons in the same stamped style, made for
+maps and app interfaces. They are bolder and simpler than the font's icons, so they read at 11 to 26 px.
+
+![Map icons on terrain colours](icons/preview.png)
+
+- [`icons/svg/`](icons/svg): 24×24 viewBox, solid white, one path per icon, no outline
+- [`icons/png/`](icons/png): 64×64, white on transparent
+
+The icons are white so you can colour them and add an outline in code; that way they read on any
+background. Each SVG has a `<title>` with its label.
+
+| File | Icon | File | Icon |
+|---|---|---|---|
+| `city` | city | `outlaw-hideout` | outlaw hideout |
+| `town` | town | `camp` | camp area |
+| `hamlet` | hamlet | `story-site` | story site (burned homestead) |
+| `railway-station` | railway station or siding | `homestead` | homestead (windmill) |
+| `semaphore` | semaphore signal | `waypoint` | player waypoint |
+| `turntable` | turntable | `mine` | mine |
+| `rail-engineering` | cuttings, embankments, rail bridges | `estate` | estate or landmark |
+| `road-bridge` | road bridge | `penitentiary` | penitentiary |
+| `coaching-inn` | coaching inn (stagecoach) | `ui-close`, `ui-plus`, `ui-minus` | close, plus, minus |
+| `boat-landing` | boat landing (anchor) | `ui-show-whole-map`, `ui-chevron`, `ui-copy` | show whole map, fold (points down), copy |
+
 ## Download
 
 Get the latest version from [Releases](../../releases), or take the files in `fonts/`.
@@ -109,5 +135,5 @@ have the letter cut out; the empty keycap frame (U+E022) is for other keys.
 
 ## License
 
-Split Mesa is licensed under the [SIL Open Font License 1.1](LICENSE). You can use it, modify it
+Split Mesa, including the icons in `icons/`, is licensed under the [SIL Open Font License 1.1](LICENSE). You can use it, modify it
 and bundle it with your projects, commercial ones included. You can't sell the font on its own.
