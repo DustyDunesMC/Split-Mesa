@@ -37,7 +37,7 @@ one, which fills in the cracks.
 
 ## Map and interface icons
 
-Besides the font, Split Mesa comes with 24 standalone icons in the same stamped style, made for
+Besides the font, Split Mesa comes with 29 standalone icons in the same stamped style, made for
 maps and app interfaces. They are bolder and simpler than the font's icons, so they read at 11 to 26 px.
 
 ![Map icons on terrain colours](icons/preview.png)
@@ -60,6 +60,9 @@ background. Each SVG has a `<title>` with its label.
 | `road-bridge` | road bridge | `penitentiary` | penitentiary |
 | `coaching-inn` | coaching inn (stagecoach) | `ui-close`, `ui-plus`, `ui-minus` | close, plus, minus |
 | `boat-landing` | boat landing (anchor) | `ui-show-whole-map`, `ui-chevron`, `ui-copy` | show whole map, fold (points down), copy |
+| `lake` | lake or water | `fort` | fort |
+| `battlefield` | battlefield (crossed sabers) | `factory` | factory |
+| `ui-view-switch` | view switch (layers) | | |
 
 ## Download
 
